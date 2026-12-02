@@ -28,7 +28,7 @@ The dataset is stored in `car_data.csv`.
 | Mileage     | Fuel efficiency in km/l              |
 | Owner Count | Number of previous owners            |
 
-### Target
+## Target
 
 `car_price` — estimated car price in Indian Rupees.
 
